@@ -405,16 +405,6 @@
       "createdAt": "2026-03-06T07:47:22.415Z"
     },
     {
-      "id": "img-2563",
-      "type": "image",
-      "src": "/media/img-2563-bfe406c228.webp",
-      "thumbnail": "/media/img-2563-bfe406c228-thumb.webp",
-      "width": 1536,
-      "height": 2048,
-      "tags": [],
-      "createdAt": "2026-03-06T07:47:22.926Z"
-    },
-    {
       "id": "img-2569",
       "type": "image",
       "src": "/media/img-2569-9fdda5f7be.webp",
@@ -1280,14 +1270,6 @@
           "itemId": "img-2558",
           "width": 3.2,
           "height": 2.1,
-          "offsetX": 0,
-          "offsetY": 0.6
-        },
-        {
-          "wall": "north",
-          "itemId": "img-3827",
-          "width": 3.2,
-          "height": 2.1,
           "offsetX": 3.3600000000000003,
           "offsetY": 0.6
         },
@@ -1301,7 +1283,7 @@
         },
         {
           "wall": "east",
-          "itemId": "img-2563",
+          "itemId": "img-2569",
           "width": 2.24,
           "height": 2.1,
           "offsetX": 2.24,
@@ -1317,7 +1299,7 @@
         },
         {
           "wall": "south",
-          "itemId": "img-2569",
+          "itemId": "img-3824",
           "width": 3.2,
           "height": 2.1,
           "offsetX": 3.3600000000000003,
@@ -1333,7 +1315,7 @@
         },
         {
           "wall": "west",
-          "itemId": "img-3824",
+          "itemId": "img-3827",
           "width": 2.24,
           "height": 2.1,
           "offsetX": 2.24,
