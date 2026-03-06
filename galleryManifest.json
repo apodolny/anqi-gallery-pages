@@ -1,0 +1,1982 @@
+{
+  "title": "Desktop Photos Gallery",
+  "version": "1.0.0",
+  "startRoomId": "room-001",
+  "controlsProfile": "room4way",
+  "items": [
+    {
+      "id": "fullsizerender",
+      "type": "image",
+      "src": "/media/fullsizerender-b85b08f871.webp",
+      "thumbnail": "/media/fullsizerender-b85b08f871-thumb.webp",
+      "width": 2048,
+      "height": 1152,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:25.066Z"
+    },
+    {
+      "id": "img-0434",
+      "type": "image",
+      "src": "/media/img-0434-a60162f4d6.webp",
+      "thumbnail": "/media/img-0434-a60162f4d6-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:13.073Z"
+    },
+    {
+      "id": "img-0465",
+      "type": "image",
+      "src": "/media/img-0465-50f369db8b.webp",
+      "thumbnail": "/media/img-0465-50f369db8b-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:12.869Z"
+    },
+    {
+      "id": "img-0691",
+      "type": "image",
+      "src": "/media/img-0691-c109e9a16a.webp",
+      "thumbnail": "/media/img-0691-c109e9a16a-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:24.098Z"
+    },
+    {
+      "id": "img-1027",
+      "type": "image",
+      "src": "/media/img-1027-0ae1e6ae46.webp",
+      "thumbnail": "/media/img-1027-0ae1e6ae46-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:24.862Z"
+    },
+    {
+      "id": "img-1252",
+      "type": "image",
+      "src": "/media/img-1252-5bc162c3aa.webp",
+      "thumbnail": "/media/img-1252-5bc162c3aa-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:11.048Z"
+    },
+    {
+      "id": "img-1332",
+      "type": "image",
+      "src": "/media/img-1332-9c81b7f336.webp",
+      "thumbnail": "/media/img-1332-9c81b7f336-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:12.700Z"
+    },
+    {
+      "id": "img-1570",
+      "type": "image",
+      "src": "/media/img-1570-e5d9de9ce5.webp",
+      "thumbnail": "/media/img-1570-e5d9de9ce5-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:34.802Z"
+    },
+    {
+      "id": "img-1594",
+      "type": "image",
+      "src": "/media/img-1594-64f3d3252a.webp",
+      "thumbnail": "/media/img-1594-64f3d3252a-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:34.348Z"
+    },
+    {
+      "id": "img-1602",
+      "type": "image",
+      "src": "/media/img-1602-9c24edec2e.webp",
+      "thumbnail": "/media/img-1602-9c24edec2e-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:34.649Z"
+    },
+    {
+      "id": "img-1626",
+      "type": "image",
+      "src": "/media/img-1626-30c2212ebe.webp",
+      "thumbnail": "/media/img-1626-30c2212ebe-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:35.311Z"
+    },
+    {
+      "id": "img-1651",
+      "type": "image",
+      "src": "/media/img-1651-155a37f5e5.webp",
+      "thumbnail": "/media/img-1651-155a37f5e5-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:35.476Z"
+    },
+    {
+      "id": "img-1686",
+      "type": "image",
+      "src": "/media/img-1686-d97eb0be1a.webp",
+      "thumbnail": "/media/img-1686-d97eb0be1a-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:34.149Z"
+    },
+    {
+      "id": "img-1750",
+      "type": "image",
+      "src": "/media/img-1750-a9d9f05d25.webp",
+      "thumbnail": "/media/img-1750-a9d9f05d25-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:35.103Z"
+    },
+    {
+      "id": "img-1761",
+      "type": "image",
+      "src": "/media/img-1761-0aba647f88.webp",
+      "thumbnail": "/media/img-1761-0aba647f88-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:33.816Z"
+    },
+    {
+      "id": "img-1800",
+      "type": "image",
+      "src": "/media/img-1800-7319f2fd18.webp",
+      "thumbnail": "/media/img-1800-7319f2fd18-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:33.520Z"
+    },
+    {
+      "id": "img-1805",
+      "type": "image",
+      "src": "/media/img-1805-4dfd40cf40.webp",
+      "thumbnail": "/media/img-1805-4dfd40cf40-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:32.154Z"
+    },
+    {
+      "id": "img-1821",
+      "type": "image",
+      "src": "/media/img-1821-e1c6bec73d.webp",
+      "thumbnail": "/media/img-1821-e1c6bec73d-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:33.132Z"
+    },
+    {
+      "id": "img-1863",
+      "type": "image",
+      "src": "/media/img-1863-419bdf8c25.webp",
+      "thumbnail": "/media/img-1863-419bdf8c25-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:32.737Z"
+    },
+    {
+      "id": "img-1877",
+      "type": "image",
+      "src": "/media/img-1877-832531fb17.webp",
+      "thumbnail": "/media/img-1877-832531fb17-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:33.324Z"
+    },
+    {
+      "id": "img-1879",
+      "type": "image",
+      "src": "/media/img-1879-063c20a808.webp",
+      "thumbnail": "/media/img-1879-063c20a808-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:32.935Z"
+    },
+    {
+      "id": "img-1950",
+      "type": "image",
+      "src": "/media/img-1950-2f67448a6a.webp",
+      "thumbnail": "/media/img-1950-2f67448a6a-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:32.546Z"
+    },
+    {
+      "id": "img-1994",
+      "type": "image",
+      "src": "/media/img-1994-751eddb4d4.webp",
+      "thumbnail": "/media/img-1994-751eddb4d4-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:32.346Z"
+    },
+    {
+      "id": "img-2076",
+      "type": "image",
+      "src": "/media/img-2076-ee7697616c.webp",
+      "thumbnail": "/media/img-2076-ee7697616c-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:31.859Z"
+    },
+    {
+      "id": "img-2103",
+      "type": "image",
+      "src": "/media/img-2103-8b7099dc57.webp",
+      "thumbnail": "/media/img-2103-8b7099dc57-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:31.993Z"
+    },
+    {
+      "id": "img-2109",
+      "type": "image",
+      "src": "/media/img-2109-60104d65f5.webp",
+      "thumbnail": "/media/img-2109-60104d65f5-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:31.656Z"
+    },
+    {
+      "id": "img-2126",
+      "type": "image",
+      "src": "/media/img-2126-7d23438c67.webp",
+      "thumbnail": "/media/img-2126-7d23438c67-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:31.144Z"
+    },
+    {
+      "id": "img-2229",
+      "type": "image",
+      "src": "/media/img-2229-143a21e88b.webp",
+      "thumbnail": "/media/img-2229-143a21e88b-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:30.457Z"
+    },
+    {
+      "id": "img-2244",
+      "type": "image",
+      "src": "/media/img-2244-a3094a240d.webp",
+      "thumbnail": "/media/img-2244-a3094a240d-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:30.650Z"
+    },
+    {
+      "id": "img-2294",
+      "type": "image",
+      "src": "/media/img-2294-c849d1c7f9.webp",
+      "thumbnail": "/media/img-2294-c849d1c7f9-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:15.996Z"
+    },
+    {
+      "id": "img-2353",
+      "type": "image",
+      "src": "/media/img-2353-094c6e4a44.webp",
+      "thumbnail": "/media/img-2353-094c6e4a44-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:16.318Z"
+    },
+    {
+      "id": "img-2427",
+      "type": "image",
+      "src": "/media/img-2427-57997ff516.webp",
+      "thumbnail": "/media/img-2427-57997ff516-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:15.615Z"
+    },
+    {
+      "id": "img-2461",
+      "type": "image",
+      "src": "/media/img-2461-43146f67fd.webp",
+      "thumbnail": "/media/img-2461-43146f67fd-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:16.583Z"
+    },
+    {
+      "id": "img-2472",
+      "type": "image",
+      "src": "/media/img-2472-e772b0f820.webp",
+      "thumbnail": "/media/img-2472-e772b0f820-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:14.962Z"
+    },
+    {
+      "id": "img-2500",
+      "type": "image",
+      "src": "/media/img-2500-02763dd647.webp",
+      "thumbnail": "/media/img-2500-02763dd647-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:15.281Z"
+    },
+    {
+      "id": "img-2521",
+      "type": "image",
+      "src": "/media/img-2521-cc7502a28a.webp",
+      "thumbnail": "/media/img-2521-cc7502a28a-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:22.100Z"
+    },
+    {
+      "id": "img-2527",
+      "type": "image",
+      "src": "/media/img-2527-19b7e1319e.webp",
+      "thumbnail": "/media/img-2527-19b7e1319e-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:21.247Z"
+    },
+    {
+      "id": "img-2530",
+      "type": "image",
+      "src": "/media/img-2530-b110fd7458.webp",
+      "thumbnail": "/media/img-2530-b110fd7458-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:21.515Z"
+    },
+    {
+      "id": "img-2532",
+      "type": "image",
+      "src": "/media/img-2532-b51315984b.webp",
+      "thumbnail": "/media/img-2532-b51315984b-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:23.453Z"
+    },
+    {
+      "id": "img-2558",
+      "type": "image",
+      "src": "/media/img-2558-7645e72389.webp",
+      "thumbnail": "/media/img-2558-7645e72389-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:22.415Z"
+    },
+    {
+      "id": "img-2563",
+      "type": "image",
+      "src": "/media/img-2563-bfe406c228.webp",
+      "thumbnail": "/media/img-2563-bfe406c228-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:22.926Z"
+    },
+    {
+      "id": "img-2569",
+      "type": "image",
+      "src": "/media/img-2569-9fdda5f7be.webp",
+      "thumbnail": "/media/img-2569-9fdda5f7be-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:23.249Z"
+    },
+    {
+      "id": "img-2582",
+      "type": "image",
+      "src": "/media/img-2582-e89bd98f5c.webp",
+      "thumbnail": "/media/img-2582-e89bd98f5c-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:17.316Z"
+    },
+    {
+      "id": "img-2610",
+      "type": "image",
+      "src": "/media/img-2610-67ecbe2ceb.webp",
+      "thumbnail": "/media/img-2610-67ecbe2ceb-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:17.652Z"
+    },
+    {
+      "id": "img-2630",
+      "type": "image",
+      "src": "/media/img-2630-b2ed9638f3.webp",
+      "thumbnail": "/media/img-2630-b2ed9638f3-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:18.087Z"
+    },
+    {
+      "id": "img-2683",
+      "type": "image",
+      "src": "/media/img-2683-831710b0e5.webp",
+      "thumbnail": "/media/img-2683-831710b0e5-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:18.292Z"
+    },
+    {
+      "id": "img-2792",
+      "type": "image",
+      "src": "/media/img-2792-c5a85c91ce.webp",
+      "thumbnail": "/media/img-2792-c5a85c91ce-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:16.895Z"
+    },
+    {
+      "id": "img-2848",
+      "type": "image",
+      "src": "/media/img-2848-7f7ffda142.webp",
+      "thumbnail": "/media/img-2848-7f7ffda142-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:17.078Z"
+    },
+    {
+      "id": "img-2857",
+      "type": "image",
+      "src": "/media/img-2857-8e472ee2d2.webp",
+      "thumbnail": "/media/img-2857-8e472ee2d2-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:18.677Z"
+    },
+    {
+      "id": "img-2902",
+      "type": "image",
+      "src": "/media/img-2902-6c61554867.webp",
+      "thumbnail": "/media/img-2902-6c61554867-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:20.763Z"
+    },
+    {
+      "id": "img-2937",
+      "type": "image",
+      "src": "/media/img-2937-53f3588396.webp",
+      "thumbnail": "/media/img-2937-53f3588396-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:19.319Z"
+    },
+    {
+      "id": "img-3037",
+      "type": "image",
+      "src": "/media/img-3037-c22a5825ce.webp",
+      "thumbnail": "/media/img-3037-c22a5825ce-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:20.552Z"
+    },
+    {
+      "id": "img-3066",
+      "type": "image",
+      "src": "/media/img-3066-ad98886742.webp",
+      "thumbnail": "/media/img-3066-ad98886742-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:21.074Z"
+    },
+    {
+      "id": "img-3105",
+      "type": "image",
+      "src": "/media/img-3105-56f10f0c4e.webp",
+      "thumbnail": "/media/img-3105-56f10f0c4e-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:31.353Z"
+    },
+    {
+      "id": "img-3152",
+      "type": "image",
+      "src": "/media/img-3152-6ac3a43111.webp",
+      "thumbnail": "/media/img-3152-6ac3a43111-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:13.558Z"
+    },
+    {
+      "id": "img-3161",
+      "type": "image",
+      "src": "/media/img-3161-93879223a9.webp",
+      "thumbnail": "/media/img-3161-93879223a9-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:30.948Z"
+    },
+    {
+      "id": "img-3172",
+      "type": "image",
+      "src": "/media/img-3172-2b4e0f1840.webp",
+      "thumbnail": "/media/img-3172-2b4e0f1840-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:26.405Z"
+    },
+    {
+      "id": "img-3276",
+      "type": "image",
+      "src": "/media/img-3276-d2e14222f0.webp",
+      "thumbnail": "/media/img-3276-d2e14222f0-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:26.741Z"
+    },
+    {
+      "id": "img-3319",
+      "type": "image",
+      "src": "/media/img-3319-a11b41dcd7.webp",
+      "thumbnail": "/media/img-3319-a11b41dcd7-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:27.368Z"
+    },
+    {
+      "id": "img-3330",
+      "type": "image",
+      "src": "/media/img-3330-c5819e88b1.webp",
+      "thumbnail": "/media/img-3330-c5819e88b1-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:25.901Z"
+    },
+    {
+      "id": "img-3338",
+      "type": "image",
+      "src": "/media/img-3338-dfb72c370c.webp",
+      "thumbnail": "/media/img-3338-dfb72c370c-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:26.998Z"
+    },
+    {
+      "id": "img-3362",
+      "type": "image",
+      "src": "/media/img-3362-f9427bdd6f.webp",
+      "thumbnail": "/media/img-3362-f9427bdd6f-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:27.753Z"
+    },
+    {
+      "id": "img-3414",
+      "type": "image",
+      "src": "/media/img-3414-b6dbf7469a.webp",
+      "thumbnail": "/media/img-3414-b6dbf7469a-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:28.229Z"
+    },
+    {
+      "id": "img-3506",
+      "type": "image",
+      "src": "/media/img-3506-d0361f98a0.webp",
+      "thumbnail": "/media/img-3506-d0361f98a0-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:28.448Z"
+    },
+    {
+      "id": "img-3513",
+      "type": "image",
+      "src": "/media/img-3513-60f16da924.webp",
+      "thumbnail": "/media/img-3513-60f16da924-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:30.159Z"
+    },
+    {
+      "id": "img-3556",
+      "type": "image",
+      "src": "/media/img-3556-fe0da82022.webp",
+      "thumbnail": "/media/img-3556-fe0da82022-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:29.558Z"
+    },
+    {
+      "id": "img-3582",
+      "type": "image",
+      "src": "/media/img-3582-0ab8173201.webp",
+      "thumbnail": "/media/img-3582-0ab8173201-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:28.647Z"
+    },
+    {
+      "id": "img-3645",
+      "type": "image",
+      "src": "/media/img-3645-138f616e94.webp",
+      "thumbnail": "/media/img-3645-138f616e94-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:13.246Z"
+    },
+    {
+      "id": "img-3698",
+      "type": "image",
+      "src": "/media/img-3698-22294f71da.webp",
+      "thumbnail": "/media/img-3698-22294f71da-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:14.757Z"
+    },
+    {
+      "id": "img-3745",
+      "type": "image",
+      "src": "/media/img-3745-3675efbe80.webp",
+      "thumbnail": "/media/img-3745-3675efbe80-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:14.442Z"
+    },
+    {
+      "id": "img-3753",
+      "type": "image",
+      "src": "/media/img-3753-610413f8a3.webp",
+      "thumbnail": "/media/img-3753-610413f8a3-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:14.085Z"
+    },
+    {
+      "id": "img-3759",
+      "type": "image",
+      "src": "/media/img-3759-35df6b1edd.webp",
+      "thumbnail": "/media/img-3759-35df6b1edd-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:15.783Z"
+    },
+    {
+      "id": "img-3824",
+      "type": "image",
+      "src": "/media/img-3824-0612831470.webp",
+      "thumbnail": "/media/img-3824-0612831470-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:21.765Z"
+    },
+    {
+      "id": "img-3827",
+      "type": "image",
+      "src": "/media/img-3827-4ba9557fa5.webp",
+      "thumbnail": "/media/img-3827-4ba9557fa5-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:22.617Z"
+    },
+    {
+      "id": "img-3930",
+      "type": "image",
+      "src": "/media/img-3930-1a4643056c.webp",
+      "thumbnail": "/media/img-3930-1a4643056c-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:23.794Z"
+    },
+    {
+      "id": "img-3959",
+      "type": "image",
+      "src": "/media/img-3959-6478950144.webp",
+      "thumbnail": "/media/img-3959-6478950144-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:24.609Z"
+    },
+    {
+      "id": "img-3973",
+      "type": "image",
+      "src": "/media/img-3973-cb8269ac68.webp",
+      "thumbnail": "/media/img-3973-cb8269ac68-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:25.269Z"
+    },
+    {
+      "id": "img-4067",
+      "type": "image",
+      "src": "/media/img-4067-5c37ac2767.webp",
+      "thumbnail": "/media/img-4067-5c37ac2767-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:24.402Z"
+    },
+    {
+      "id": "img-4194",
+      "type": "image",
+      "src": "/media/img-4194-c596b7cfa9.webp",
+      "thumbnail": "/media/img-4194-c596b7cfa9-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:12.484Z"
+    },
+    {
+      "id": "img-4260",
+      "type": "image",
+      "src": "/media/img-4260-a537b9c475.webp",
+      "thumbnail": "/media/img-4260-a537b9c475-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:10.827Z"
+    },
+    {
+      "id": "img-4266",
+      "type": "image",
+      "src": "/media/img-4266-a5b426d455.webp",
+      "thumbnail": "/media/img-4266-a5b426d455-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:11.486Z"
+    },
+    {
+      "id": "img-4284",
+      "type": "image",
+      "src": "/media/img-4284-d1be969433.webp",
+      "thumbnail": "/media/img-4284-d1be969433-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:11.279Z"
+    },
+    {
+      "id": "img-4289",
+      "type": "image",
+      "src": "/media/img-4289-bc65433f01.webp",
+      "thumbnail": "/media/img-4289-bc65433f01-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:11.807Z"
+    },
+    {
+      "id": "img-4319",
+      "type": "image",
+      "src": "/media/img-4319-3169cd6aa6.webp",
+      "thumbnail": "/media/img-4319-3169cd6aa6-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:12.115Z"
+    },
+    {
+      "id": "img-4361",
+      "type": "image",
+      "src": "/media/img-4361-5134264c51.webp",
+      "thumbnail": "/media/img-4361-5134264c51-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:17.874Z"
+    },
+    {
+      "id": "img-4821",
+      "type": "image",
+      "src": "/media/img-4821-150ea064a6.webp",
+      "thumbnail": "/media/img-4821-150ea064a6-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:19.523Z"
+    },
+    {
+      "id": "img-4991",
+      "type": "image",
+      "src": "/media/img-4991-a5e90d0378.webp",
+      "thumbnail": "/media/img-4991-a5e90d0378-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:20.232Z"
+    },
+    {
+      "id": "img-5100",
+      "type": "image",
+      "src": "/media/img-5100-8f9e610f7a.webp",
+      "thumbnail": "/media/img-5100-8f9e610f7a-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:26.210Z"
+    },
+    {
+      "id": "img-5665",
+      "type": "image",
+      "src": "/media/img-5665-ea2930d73f.webp",
+      "thumbnail": "/media/img-5665-ea2930d73f-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:29.847Z"
+    },
+    {
+      "id": "img-5769",
+      "type": "image",
+      "src": "/media/img-5769-296bd1cf1c.webp",
+      "thumbnail": "/media/img-5769-296bd1cf1c-thumb.webp",
+      "width": 2048,
+      "height": 1536,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:28.949Z"
+    },
+    {
+      "id": "img-6627",
+      "type": "image",
+      "src": "/media/img-6627-837448ed86.webp",
+      "thumbnail": "/media/img-6627-837448ed86-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:29.249Z"
+    },
+    {
+      "id": "img-7355",
+      "type": "image",
+      "src": "/media/img-7355-acc71a05ae.webp",
+      "thumbnail": "/media/img-7355-acc71a05ae-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:18.988Z"
+    },
+    {
+      "id": "img-7893",
+      "type": "image",
+      "src": "/media/img-7893-a36c4c4807.webp",
+      "thumbnail": "/media/img-7893-a36c4c4807-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:19.808Z"
+    },
+    {
+      "id": "img-9536",
+      "type": "image",
+      "src": "/media/img-9536-2304033b4c.webp",
+      "thumbnail": "/media/img-9536-2304033b4c-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:25.583Z"
+    },
+    {
+      "id": "img-9611",
+      "type": "image",
+      "src": "/media/img-9611-e19270037f.webp",
+      "thumbnail": "/media/img-9611-e19270037f-thumb.webp",
+      "width": 1536,
+      "height": 2048,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:13.773Z"
+    },
+    {
+      "id": "photo-2026-01-24-08-50-40",
+      "type": "image",
+      "src": "/media/photo-2026-01-24-08-50-40-0d37c3168a.webp",
+      "thumbnail": "/media/photo-2026-01-24-08-50-40-0d37c3168a-thumb.webp",
+      "width": 1600,
+      "height": 1200,
+      "tags": [],
+      "createdAt": "2026-03-06T07:47:24.663Z"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room-001",
+      "title": "March",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "img-1570",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-1651",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-1594",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-1686",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-1602",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-1750",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-1626",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-1761",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room-002",
+      "title": "April",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "img-1800",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-1877",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-1805",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-1879",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-1821",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-1950",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-1863",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-1994",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room-003",
+      "title": "May",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "img-2076",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-2229",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-2103",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-2244",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-2109",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-3105",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-2126",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-3161",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room-004",
+      "title": "June",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "img-2294",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-2472",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-2353",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-2500",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-2427",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-3759",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-2461",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 0,
+          "offsetY": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room-005",
+      "title": "July",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "img-2521",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-2558",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 0,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-3827",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-2527",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-2563",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-2530",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-2569",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-2532",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-3824",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room-006",
+      "title": "August",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "img-2582",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-2792",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-2610",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-2848",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-2630",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-2857",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-2683",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-4361",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room-007",
+      "title": "September",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "img-2902",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-4821",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-2937",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-4991",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-3037",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-7355",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-3066",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-7893",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room-008",
+      "title": "October",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "img-3172",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-3338",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-3276",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-3362",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-3319",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-5100",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-3330",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-9536",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room-009",
+      "title": "November",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "img-3414",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-3582",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-3506",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-5665",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-3513",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-5769",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-3556",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-6627",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room-010",
+      "title": "December",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "img-0434",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-3698",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-0465",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-3745",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-3152",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-3753",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-3645",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-9611",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room-011",
+      "title": "January",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "fullsizerender",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-3959",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-0691",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-3973",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-1027",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-4067",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-3930",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "photo-2026-01-24-08-50-40",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        }
+      ]
+    },
+    {
+      "id": "room-012",
+      "title": "February",
+      "size": {
+        "width": 12,
+        "depth": 8,
+        "height": 4
+      },
+      "wallSlots": [
+        {
+          "wall": "north",
+          "itemId": "img-1252",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "north",
+          "itemId": "img-4266",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-1332",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "east",
+          "itemId": "img-4284",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-4194",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": -3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "south",
+          "itemId": "img-4289",
+          "width": 3.2,
+          "height": 2.1,
+          "offsetX": 3.3600000000000003,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-4260",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": -2.24,
+          "offsetY": 0.6
+        },
+        {
+          "wall": "west",
+          "itemId": "img-4319",
+          "width": 2.24,
+          "height": 2.1,
+          "offsetX": 2.24,
+          "offsetY": 0.6
+        }
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "fromRoomId": "room-001",
+      "toRoomId": "room-002",
+      "direction": "north"
+    },
+    {
+      "fromRoomId": "room-002",
+      "toRoomId": "room-001",
+      "direction": "south"
+    },
+    {
+      "fromRoomId": "room-002",
+      "toRoomId": "room-003",
+      "direction": "north"
+    },
+    {
+      "fromRoomId": "room-003",
+      "toRoomId": "room-002",
+      "direction": "south"
+    },
+    {
+      "fromRoomId": "room-003",
+      "toRoomId": "room-004",
+      "direction": "north"
+    },
+    {
+      "fromRoomId": "room-004",
+      "toRoomId": "room-003",
+      "direction": "south"
+    },
+    {
+      "fromRoomId": "room-004",
+      "toRoomId": "room-005",
+      "direction": "north"
+    },
+    {
+      "fromRoomId": "room-005",
+      "toRoomId": "room-004",
+      "direction": "south"
+    },
+    {
+      "fromRoomId": "room-005",
+      "toRoomId": "room-006",
+      "direction": "north"
+    },
+    {
+      "fromRoomId": "room-006",
+      "toRoomId": "room-005",
+      "direction": "south"
+    },
+    {
+      "fromRoomId": "room-006",
+      "toRoomId": "room-007",
+      "direction": "north"
+    },
+    {
+      "fromRoomId": "room-007",
+      "toRoomId": "room-006",
+      "direction": "south"
+    },
+    {
+      "fromRoomId": "room-007",
+      "toRoomId": "room-008",
+      "direction": "north"
+    },
+    {
+      "fromRoomId": "room-008",
+      "toRoomId": "room-007",
+      "direction": "south"
+    },
+    {
+      "fromRoomId": "room-008",
+      "toRoomId": "room-009",
+      "direction": "north"
+    },
+    {
+      "fromRoomId": "room-009",
+      "toRoomId": "room-008",
+      "direction": "south"
+    },
+    {
+      "fromRoomId": "room-009",
+      "toRoomId": "room-010",
+      "direction": "north"
+    },
+    {
+      "fromRoomId": "room-010",
+      "toRoomId": "room-009",
+      "direction": "south"
+    },
+    {
+      "fromRoomId": "room-010",
+      "toRoomId": "room-011",
+      "direction": "north"
+    },
+    {
+      "fromRoomId": "room-011",
+      "toRoomId": "room-010",
+      "direction": "south"
+    },
+    {
+      "fromRoomId": "room-011",
+      "toRoomId": "room-012",
+      "direction": "north"
+    },
+    {
+      "fromRoomId": "room-012",
+      "toRoomId": "room-011",
+      "direction": "south"
+    }
+  ]
+}
